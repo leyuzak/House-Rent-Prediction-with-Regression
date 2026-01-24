@@ -1,5 +1,1 @@
-# Ignore Jupyter notebooks in language stats
 *.ipynb linguist-vendored
-
-# (Optional) Force Python language detection for .py files
-*.py linguist-language=Python
